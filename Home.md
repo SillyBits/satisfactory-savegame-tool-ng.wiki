@@ -4,4 +4,5 @@ This wiki will contain rough sketches on how this tool works and what you're abl
 
 To get familiar with basic handling, visit the page describing the [[Main window|Main-window]].
 
-Dialogs and such can be found on [[Dialogs]].
+Information regarding the dialogs avail can be found on the [[Dialogs]] page, whereas the actions possible can be found on the dedicated [[Actions]] page.
+

@@ -1,0 +1,47 @@
+# Dialogs
+
+This tool also hosts a ton of dialogs, or better will be hosting a ton :smile:
+
+Only few available as of now which are described on this page.
+
+***
+
+### About box
+
+The most important dialog of all, reached from _Help_ menu located at the far right.
+Contains typical information like version, author and a short description incl. links (e.g. to reached the tool source on Github). This dialog will also name people who contributed to the tool, either directly or indirectly.
+
+![](images/Dialog-About.png)
+
+### Changelog
+
+Next up, the _Changelog_, also available in the _Help_ menu.
+Nothing special to say, just a list of versions.
+
+![](images/Dialog-Changelog.png)
+
+### Property details
+
+There is way more information stored in those saves than the details panel is able to show as the panel "compresses" information to show the most relevant ones in a nice way. 
+
+To get ahold the original information, press your right mouse button when a leaf node is selected and a small context menu will pop up which allows you to _Inspect_ the currently selected leaf. But this will only work on leafs, pressing right mouse button on a tree node will do just nothing, be aware.
+
+![](images/Tree-Contextmenu.png)
+
+![](images/Dialog-Inspect.png)
+![](images/Dialog-Inspect-2.png)
+
+This dialog allows for exporting the information shown by using the _Save_ button.
+
+### Image display
+
+Another dialog which will come in handy, as of now used to show your actual "Fog of war" if you've navigated to
+"Script / FactoryGame / FGMapManager / MapManager".
+
+![](images/Dialog-Image.png)
+
+This dialog also allows for exporting the information shown by using the _Save_ button.
+
+***
+
+More to come...

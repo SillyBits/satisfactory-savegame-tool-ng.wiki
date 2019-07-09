@@ -4,4 +4,4 @@ This wiki will contain rough sketches on how this tool works and what you're abl
 
 To get familiar with basic handling, visit the page describing the [[Main window|Main-window]].
 
-Dialogs and such can be found on [[Dialogs]] (TODO)
+Dialogs and such can be found on [[Dialogs]].

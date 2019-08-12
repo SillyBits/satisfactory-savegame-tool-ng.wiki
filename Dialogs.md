@@ -6,6 +6,22 @@ Only few available as of now which are described on this page.
 
 ***
 
+### Options dialog
+
+Allows for configuring different aspects of the tool, with aspects being grouped on individual tab pages.
+
+#### General
+General tab allows for defining you favorite language, where you save are located and where to store exported data.
+
+![](images/Options-General.png)
+
+#### Trees
+This page allows for tweaking the trees being shown. You can change both order and visibility.
+
+![](images/Options-Trees.png)
+
+***
+
 ### About box
 
 The most important dialog of all, reached from _Help_ menu located at the far right.

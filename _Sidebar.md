@@ -2,13 +2,20 @@
 
 1. [[Main window|Main-window]]
 
-2. [[Dialogs]]
+2. Trees
+* [[Simple|Trees#simple]]
+* [[Classes|Trees#classes]]
+* [[Paths|Trees#paths]]
+* [[Living|Trees#living]]
+* [[Buildings|Trees#buildings]]
+
+3. [[Dialogs]]
 * [[Options dialog|Dialogs#options-dialog]]
 * [[About box|Dialogs#about-box]]
 * [[Changelog|Dialogs#changelog]]
 * [[Property details|Dialogs#property-details]]
 * [[Image display|Dialogs#image-display]]
 
-3. [[Actions]]
+4. [[Actions]]
 * [[Validate|Actions#validate]]
 * [[Compare|Actions#compare]]

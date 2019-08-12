@@ -2,7 +2,7 @@
 
 1. [[Main window|Main-window]]
 
-2. Trees
+2. [[Trees]]
 * [[Simple|Trees#simple]]
 * [[Classes|Trees#classes]]
 * [[Paths|Trees#paths]]

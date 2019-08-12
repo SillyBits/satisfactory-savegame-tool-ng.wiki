@@ -3,7 +3,7 @@
 1. [[Main window|Main-window]]
 
 2. [[Dialogs]]
-* [[About box|Dialogs#options-dialog]]
+* [[Options dialog|Dialogs#options-dialog]]
 * [[About box|Dialogs#about-box]]
 * [[Changelog|Dialogs#changelog]]
 * [[Property details|Dialogs#property-details]]

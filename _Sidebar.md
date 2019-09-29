@@ -21,3 +21,5 @@
 4. [[Actions]]
 * [[Validate|Actions#validate]]
 * [[Compare|Actions#compare]]
+
+9. [[Frequently asked questions|FaQ]]

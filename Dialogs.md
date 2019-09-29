@@ -37,12 +37,16 @@ Contains typical information like version, author and a short description incl. 
 
 ![](images/Dialog-About.png)
 
+***
+
 ### Changelog
 
 Next up, the _Changelog_, also available in the _Help_ menu.
 Nothing special to say, just a list of versions.
 
 ![](images/Dialog-Changelog.png)
+
+***
 
 ### Export
 
@@ -51,6 +55,8 @@ A neat little feature this tool allows for is the ability to export savegames in
 As description is quite big, decision was made to give it its own page which can be found [[here|Export-dialog]].
 
 ![](images/Dialog-Export.png)
+
+***
 
 ### Property details
 
@@ -64,6 +70,8 @@ To get ahold the original information, press your right mouse button when a leaf
 ![](images/Dialog-Inspect-2.png)
 
 This dialog allows for exporting the information shown by using the _Save_ button.
+
+***
 
 ### Image display
 

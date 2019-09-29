@@ -4,6 +4,13 @@ This tool also hosts a ton of dialogs, or better will be hosting a ton :smile:
 
 Only few available as of now which are described on this page.
 
+* [[Options dialog|Dialogs#options-dialog]]
+* [[About box|Dialogs#about-box]]
+* [[Changelog|Dialogs#changelog]]
+* [[Export|Dialogs#export]]
+* [[Property details|Dialogs#property-details]]
+* [[Image display|Dialogs#image-display]]
+
 ***
 
 ### Options dialog

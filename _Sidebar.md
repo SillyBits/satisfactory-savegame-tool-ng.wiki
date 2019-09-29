@@ -13,6 +13,8 @@
 * [[Options dialog|Dialogs#options-dialog]]
 * [[About box|Dialogs#about-box]]
 * [[Changelog|Dialogs#changelog]]
+* [[Export|Dialogs#export]]
+  * [[More in-depth details|Export-dialog]]
 * [[Property details|Dialogs#property-details]]
 * [[Image display|Dialogs#image-display]]
 

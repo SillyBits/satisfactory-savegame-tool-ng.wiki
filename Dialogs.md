@@ -11,14 +11,22 @@ Only few available as of now which are described on this page.
 Allows for configuring different aspects of the tool, with aspects being grouped on individual tab pages.
 
 #### General
+
 General tab allows for defining you favorite language, where you save are located and where to store exported data.
 
 ![](images/Options-General.png)
 
 #### Trees
+
 This page allows for tweaking the trees being shown. You can change both order and visibility.
 
 ![](images/Options-Trees.png)
+
+#### Reporting [not available yet] 
+
+Future versions will allow you to tweak several reporting options, besides uploading crash reports you can choose to contribute to different projects by uploading specific data from your save game.
+
+![](images/Options-Reporting.png)
 
 ***
 

@@ -40,7 +40,7 @@ Second info block is sort-of a _summary_, `CompressedSize` contains the actual l
 
 Third to N-th info block are _sub-chunks_ with their `UncompressedSize` being summed up until it reaches `UncompressedSize` from _summary_. As stated earlier, current save format uses only a single sub-chunk which contains the compressed chunk data as a whole, but this might change.
 
-After all the info blocks were dealt with, actual data starts. This is using standard zlib compression (with window size at a 15 bits).
+After each sub-chunk info block, actual sub-chunk data starts. This is using standard zlib compression (with window size at a 15 bits).
 
 Summary ... or tl;dr :smile: :
 ```
@@ -49,11 +49,9 @@ Summary ... or tl;dr :smile: :
 | ChunkInfo | Summary                       |
 +-----------+-------------------------------+
 | ChunkInfo | Sub chunk #0                  |
-      |            |
-| ChunkInfo | Sub chunk #N                  |
-+-----------+-------------------------------+
 | byte[]    | zlib compressed data block #0 |
       |            |
+| ChunkInfo | Sub chunk #N                  |
 | byte[]    | zlib compressed data block #N |
 +-----------+-------------------------------+
 ```

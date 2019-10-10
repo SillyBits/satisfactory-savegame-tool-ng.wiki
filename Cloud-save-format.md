@@ -38,9 +38,9 @@ Now the more tricky part, and this might be used in future versions, so one shou
 
 Second info block is sort-of a _summary_, `CompressedSize` contains the actual length of all compressed data blocks in this chunk, and `UncompressedSize` being the same as with first info block (`131072`). 
 
-Third to N-th info block are _sub-chunks_ with their `UncompressedSize` being summed up until it reaches `UncompressedSize` from _summary_. As stated earlier, current save format uses only a single sub-chunk which contains the compressed chunk data as a whole, but this might change.
+Third to N-th info block are sub-chunks with their UncompressedSize being summed up until it reaches UncompressedSize from summary. As stated earlier, current save format uses only a single sub-chunk which contains the compressed chunk data as a whole, but this might change.
 
-After each sub-chunk info block, actual sub-chunk data starts. This is using standard zlib compression (with window size at a 15 bits).
+After all the info blocks were dealt with, actual data starts. This is using standard zlib compression (with window size at a 15 bits).
 
 Summary ... or tl;dr :smile: :
 ```
@@ -49,9 +49,11 @@ Summary ... or tl;dr :smile: :
 | ChunkInfo | Summary                       |
 +-----------+-------------------------------+
 | ChunkInfo | Sub chunk #0                  |
-| byte[]    | zlib compressed data block #0 |
       |            |
 | ChunkInfo | Sub chunk #N                  |
++-----------+-------------------------------+
+| byte[]    | zlib compressed data block #0 |
+      |            |
 | byte[]    | zlib compressed data block #N |
 +-----------+-------------------------------+
 ```
@@ -70,6 +72,9 @@ To ease navigation, first thing is to get all those chunk infos together and to 
 
 ```c++
 _chunks = new Cloudsave::ChunkList();
+Cloudsave::ChunkInfo infos[128];
+int count;
+__int64 curr_offset = 0;
 while (_reader->Pos < _reader->Size)
 {
 	__int64 last_pos = _reader->Pos;
@@ -83,19 +88,20 @@ while (_reader->Pos < _reader->Size)
 	Cloudsave::ChunkInfo summary;
 	summary.Read(_reader);
 
+	count = 0;
 	while (summary.UncompressedSize > 0)
 	{
-		__int64 curr_pos = _reader->Pos;
-		Cloudsave::ChunkInfo chunk;
-		chunk.Read(_reader);
+		infos[count].Read(_reader);
 
-		_chunks->Add(_reader->Pos, chunk.CompressedSize, curr_offset, chunk.UncompressedSize);
-		curr_offset += chunk.UncompressedSize;
+		summary.UncompressedSize -= infos[count].UncompressedSize;
+		++count;
+	}
+	for (int i = 0; i < count; ++i)
+	{
+		_chunks->Add(_reader->Pos, infos[i].CompressedSize, curr_offset, infos[i].UncompressedSize);
+		curr_offset += infos[i].UncompressedSize;
 
-		_reader->Seek(chunk.CompressedSize, IReader::Positioning::Relative);
-
-		summary.CompressedSize   -= chunk.CompressedSize;
-		summary.UncompressedSize -= chunk.UncompressedSize;
+		_reader->Seek(infos[i].CompressedSize, IReader::Positioning::Relative);
 	}
 }
 
@@ -113,12 +119,12 @@ _offset = 4; // To skip save size read already
 ```c++
 __int32 retval;
 z_stream z;
-z.zalloc = &zlibAlloc;
-z.zfree = &zlibFree;
-z.opaque = Z_NULL;
-z.next_in = _io_buff;
-z.avail_in = (uInt)(node->_size & 0x7FFFFFFF);
-z.next_out = pOutBuffer;
+z.zalloc    = &zlibAlloc;
+z.zfree     = &zlibFree;
+z.opaque    = Z_NULL;
+z.next_in   = _io_buff;
+z.avail_in  = (uInt)(node->_size & 0x7FFFFFFF);
+z.next_out  = pOutBuffer;
 z.avail_out = (uInt)(node->Size & 0x7FFFFFFF);
 
 retval = inflateInit2(&z, /*windowBits=*/15);

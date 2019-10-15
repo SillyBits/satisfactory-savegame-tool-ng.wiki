@@ -33,5 +33,19 @@ You're also advised to _Save_ the report to assist you with finding those refere
 
 ### Compare
 
-This actions is still T.B.D., but its goal is to allow for comparing 2 different saves, showing their differences in a yet-T.B.D. manner ... so many T.B.D., isn't of a surprise this actions isn't avail yet :angel: 
+If triggered, this will query for a second savegame to compare against. After all node from both saves are compared, which will take quite a while on huge saves, you will be presented either
 
+![](Action-Compare-NoDifferences.png)
+
+or
+
+![](Action-Compare-HasDifferences.png)
+
+Hitting _Yes_ will open up the differences dialogs as shown below: 
+
+![](images/Action-Compare-Results.png)
+
+The top-left buttons allows you to fine-grain visualisation by showing/hiding rows:
+* Left missing in right
+* Differences between left and right
+* Right missing in left

@@ -35,11 +35,11 @@ You're also advised to _Save_ the report to assist you with finding those refere
 
 If triggered, this will query for a second savegame to compare against. After all node from both saves are compared, which will take quite a while on huge saves, you will be presented either
 
-![](Action-Compare-NoDifferences.png)
+![](images/Action-Compare-NoDifferences.png)
 
 or
 
-![](Action-Compare-HasDifferences.png)
+![](images/Action-Compare-HasDifferences.png)
 
 Hitting _Yes_ will open up the differences dialogs as shown below: 
 

@@ -22,4 +22,7 @@
 * [[Validate|Actions#validate]]
 * [[Compare|Actions#compare]]
 
-9. [[Frequently asked questions|FaQ]]
+8. [[Frequently asked questions|FaQ]]
+
+9. [[Technical details|Technical-details]]
+* [[Description of new cloud save format|Cloud-save-format]]
